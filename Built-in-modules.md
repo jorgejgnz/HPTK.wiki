@@ -23,5 +23,5 @@ This module contains and updates the list and state of interactions (hover, touc
 ## Interactable
 This module contains the number of interactions that are happening on it as well as the list of other modules that are associated to the object instead of a ProxyHand. The interactable doesn’t know what interactors it is interacting with. Its model is updated thanks to the events invoked by the different Interactors that act on it. InteractableHandler (instantiated as InteractableController) also has useful UnityEvents that you can use (e.g. OnHover, OnFirstGrab, or OnLastUntouch).
 
-## Class diagram
+# Class diagram
 ![HPTK Class Diagram](https://i.imgur.com/B4lNP6m.png)
