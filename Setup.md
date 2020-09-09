@@ -1,4 +1,4 @@
-# How to set up a simple scene using HPTK?
+# 'Making of' the HPTK-Sample scene
 You can build a scene with an avatar and a dummy following these steps:
 1. Follow [Getting Started](https://github.com/jorgejgnz/HPTK) section. Check that *Project Settings* and *Build Settings* are configured according to [Oculus documentation](https://developer.oculus.com/documentation/unity/unity-conf-settings/)
     * Check that *Project Settings/Physics* are configured as specified in [Getting Started](https://github.com/jorgejgnz/HPTK) section.
