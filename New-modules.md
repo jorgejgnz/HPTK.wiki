@@ -15,12 +15,12 @@ Only the Controllers can access their Models directly. Thus, by sharing Handlers
 ## Handler
 Handler has no functions, only events and ViewModel. The information that can be accessed from a Handler should be, whenever possible, read-only. 
 
-## Code architecture
+# Code architecture
 The following image depicts the code architecture of a HPTK module:
 
 ![HPTK Module Architecture](https://i.imgur.com/8kHLcGD.png)
 
-## Example
+# Example
 If you want to generate sound feedback according to the friction of a slave hand, you can calculate and store a friction value for the whole hand to be read by the sound engine.
 To calculate the friction value, you will need to access the Rigidbodies of one or more bones in the slave hand so YourModel should contain a reference to a ProxyHandModel which contains the references to the Rigidbodies of that slave hand.
 In the Start function of YourController you must register YourHandler in the ProxyHandModel.relatedHandlers list so that YourHandler is accessible to other modules from ProxyHandModel.
