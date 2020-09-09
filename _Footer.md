@@ -1,5 +1,5 @@
 # Author
-* **Jorge Juan González** - *HCI Researcher at I3A (UCLM)*
+**Jorge Juan González** - *HCI Researcher at I3A (UCLM)*
 
 [LinkedIn](https://www.linkedin.com/in/jorgejgnz/) - [Twitter](https://twitter.com/jorgejgnz) - [ResearchGate](https://www.researchgate.net/profile/Jorge_Juan_Gonzalez) - [GitHub](https://github.com/jorgejgnz)
 
