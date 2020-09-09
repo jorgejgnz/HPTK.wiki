@@ -18,7 +18,7 @@ Handler has no functions, only events and ViewModel. The information that can be
 # Code architecture
 The following image depicts the code architecture of a HPTK module:
 
-![HPTK Module Architecture](https://i.imgur.com/8kHLcGD.png)
+![HPTK Module Architecture](https://i.imgur.com/uzTYLCd.png)
 
 # Example
 If you want to generate sound feedback according to the friction of a slave hand, you can calculate and store a friction value for the whole hand to be read by the sound engine.
