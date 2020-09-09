@@ -15,7 +15,7 @@ Only the Controllers can access their Models directly. Thus, by sharing Handlers
 ## Handler
 Handler has no functions, only events and ViewModel. The information that can be accessed from a Handler should be, whenever possible, read-only. 
 
-## Code architecture for HPTK modules
+## Code architecture
 The following image depicts the code architecture of a HPTK module:
 
 ![HPTK Module Architecture](https://i.imgur.com/8kHLcGD.png)
