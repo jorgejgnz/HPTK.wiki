@@ -11,4 +11,4 @@ Linn, Allison. Talking with your hands: How Microsoft researchers are moving bey
 [https://blogs.microsoft.com/](https://blogs.microsoft.com/ai/talking-hands-microsoft-researchers-moving-beyond-keyboard-mouse/)
 
 # License
-[MIT](./LICENSE.md)
+MIT
