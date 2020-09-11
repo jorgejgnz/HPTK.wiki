@@ -1,4 +1,4 @@
-# How to build new HTPK modules
+# How to build custom HTPK modules
 The file Scripts/ModuleSkeleton.cs contains a skeleton code that you can use as a guide. Each module involves 4 main classes: Model, Handler, ViewModel (nested class in Handler) and Controller.
 
 ## Model
