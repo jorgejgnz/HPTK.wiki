@@ -69,15 +69,3 @@ HPTK includes different configuration assets which default values have already b
 ## 8. Community and support
 If you'd like to discuss your issues or ideas to improve this project, please join the following Discord server: [VRdevs&testers](https://discord.gg/7kRYjX7).
 There is a public channel called #HPTK.
-
-# Getting started with HPTK
-
-1. Obtain *HPTK*.
-1. Import *Oculus Integration*.
-1. Configure *Build Settings* (Oculus Quest).
-1. Configure *Project Settings* (!).
-1. Setup a scene with *hand tracking support* (Oculus Quest).
-1. Setup *HPTK specific components*.
-1. Modify/Create *HPTK Configuration Assets* (if needed).
-
-Check [Wiki](https://github.com/jorgejgnz/HPTK/wiki/Getting-started) for a detailed **step-by-step guide**.
