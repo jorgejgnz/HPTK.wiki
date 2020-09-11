@@ -12,7 +12,7 @@ This module contains and updates the information related to each hand, both in i
 ## Input
 This module takes the values provided by an InputDataProvider and updates the transformations of each bone of the master representation of a ProxyHand. An InputDataProvider is responsible for providing the list of AbstractTransforms for each bone in the correct format regardless of the platform (input abstraction). At the moment, only 2 are included:
 * OVRSkeletonTracker: It takes the transforms from OVRSkeleton.Bones (Oculus Quest).
-* RelativeskeletonTracker: Mimics the transforms of another ProxyHand according to a reference point. Used in the mirrored character.
+* RelativeSkeletonTracker: Mimics the transforms of another ProxyHand according to a reference point. Used in the mirrored character.
 
 ## HandPhysics
 This module updates the ConfigurableJoints of the slave representation of a ProxyHand and allows the slave to reach its master. You can change the physical configuration of the hand by changing the reference to the HandPhysicsConfiguration asset in HandPhysicsModel. If you leave it empty, HPTK will use the HandPhysicsConfiguration asset referenced in CoreModel. HandPhysicsConfiguration allows you to fine tune many parameters to make hands stronger, weaker or even make the hand to follow fingers but not wrist.
