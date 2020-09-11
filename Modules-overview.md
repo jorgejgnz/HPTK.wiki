@@ -1,4 +1,4 @@
-# Built-in HPTK modules
+# Modules overview
 
 ## Core
 The model of this module is accessible from any HPTKElement and contains both the models for every avatars in the scene and the references to the objects that should only be instantiated once in the scene (singletons). It includes references to configuration assets.
