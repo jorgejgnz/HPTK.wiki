@@ -1,3 +1,3 @@
-1. [Detailed description of built-in modules](https://github.com/jorgejgnz/HPTK/wiki/Built-in-modules)
-1. [How to build new HPTK modules](https://github.com/jorgejgnz/HPTK/wiki/New-modules)
+1. [How to build custom HPTK modules](https://github.com/jorgejgnz/HPTK/wiki/Custom-modules)
+1. [Description of included HPTK modules](https://github.com/jorgejgnz/HPTK/wiki/Modules-overview)
 1. ['Making of' the HPTK-Sample scene](https://github.com/jorgejgnz/HPTK/wiki/Setup)
