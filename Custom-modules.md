@@ -4,7 +4,7 @@ The file Scripts/ModuleSkeleton.cs contains a skeleton code that you can use as 
 ## Model
 Include those variables that are relevant to Your module. Make sure that these variables do not already exist in any HPTKModel. 
 If the information domain for Your module involves an Avatar, ProxyHand or Interactable object, include a reference to AvatarModel, ProxyHandModel or InteractableModel respectively.
-Let’s assume that we want to build a Your module. Then we will need to create YourModel, YourHandler, YourHandler.YourViewModel and YourController.
+Let’s assume that we want to build a Your module. Then we will need to create YourModel, YourHandler, YourViewModel (nested in YourHandler) and YourController.
 If you need to extend a HPTKModel and you can't include the new information in YourModel, create a class that extends the HPTKModel that YourModel is referring to and include the variables you need there, this way it will be easier to maintain and combine with other projects.
 
 ## Controller
