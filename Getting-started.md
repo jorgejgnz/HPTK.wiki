@@ -46,7 +46,7 @@ Other:
 
 ## 5. Setup a scene with hand tracking support (Oculus Quest)
 - Install XR Plugin Management. Add *Oculus* in *Plug-in Providers*.
-- Set Stereo Rendering Mode to *Single Pass Instanced* and *Multiview*.
+- Set Stereo Rendering Mode Android to *Multiview*.
 - Delete any *MainCamera* in scene. Add *OVRCameraRig* prefab.
 - Add *OVRHandPrefabs* for each hand as **children** of *LeftHandAnchor* and *RightHandAnchor* (children of *OVRCameraRig* object).
 - Set *Hand Tracking Support* (*OVRManager* component in *OVRCameraRig* object) to *Controllers And Hands*.
