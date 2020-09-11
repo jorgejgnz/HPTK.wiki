@@ -5,9 +5,9 @@
 
 ## Acknowledgements
 
-Michael Stevenson - [GitHub](https://github.com/mstevenson)
+**Oxters Wyzgowski** - [GitHub](https://github.com/oxters168) - [Twitter](https://twitter.com/OxGamesCo)
 
-Oxters Wyzgowski - [GitHub](https://github.com/oxters168)
+**Michael Stevenson** - [GitHub](https://github.com/mstevenson)
 
 Nasim, K, Kim, YJ. Physics-based assistive grasping for robust object manipulation in virtual reality. Comput Anim Virtual Worlds. 2018; 29:e1820. [https://doi.org/10.1002/cav.1820](https://doi.org/10.1002/cav.1820)
 
