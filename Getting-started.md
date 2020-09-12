@@ -68,4 +68,4 @@ HPTK includes different configuration assets which default values have already b
 
 ## 8. Community and support
 If you'd like to discuss your issues or ideas to improve this project, please join the following Discord server: [VRdevs&testers](https://discord.gg/7kRYjX7).
-There is a public channel called #HPTK.
+There is a public channel called #hptk.
