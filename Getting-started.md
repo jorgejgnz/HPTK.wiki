@@ -11,7 +11,7 @@ Then clone using this command "git clone https://github.com/jorgejgnz/HPTK.git"
     This will clone the master branch of HPTK. This repository does not contain submodules.
 	
 ### Option b. Import package
-Download latest released package (.unitypackage).
+Download [latest released package](https://github.com/jorgejgnz/HPTK/releases/tag/0.1.0) (.unitypackage).
 After that, import it from the Unity Editor by clicking on *Assets/Import package/Custom package*.
 Then select the downloaded .unitypackage file.
 
