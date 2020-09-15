@@ -1,6 +1,6 @@
 # Getting started with HPTK
 
-[![openupm](https://img.shields.io/npm/v/com.coffee.upm-git-extension?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.coffee.upm-git-extension/)
+[![openupm](https://img.shields.io/npm/v/com.jorgejgnz.upm-hptk?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.jorgejgnz.hptk/)
 [![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/jorgejgnz/HPTK?include_prereleases)](https://github.com/jorgejgnz/HPTK/releases)
 ![](https://img.shields.io/badge/unity-2019.4%20or%20later-green.svg)
 [![](https://img.shields.io/github/license/mob-sakai/UpmGitExtension.svg)](https://github.com/mob-sakai/UpmGitExtension/blob/upm/LICENSE.txt)
