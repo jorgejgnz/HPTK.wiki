@@ -4,7 +4,6 @@
 [![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/jorgejgnz/HPTK?include_prereleases)](https://github.com/jorgejgnz/HPTK/releases)
 ![](https://img.shields.io/badge/unity-2019.4%20or%20later-green.svg)
 [![](https://img.shields.io/github/license/mob-sakai/UpmGitExtension.svg)](https://github.com/mob-sakai/UpmGitExtension/blob/upm/LICENSE.txt)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](http://makeapullrequest.com)
 [![](https://img.shields.io/twitter/follow/jorgejgnz.svg?label=Follow&style=social)](https://twitter.com/intent/follow?screen_name=jorgejgnz)
 
 ## 1. Obtain HPTK
