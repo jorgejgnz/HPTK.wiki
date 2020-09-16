@@ -2,9 +2,7 @@
 
 ## 1. Obtain HPTK
 
-In Unity Editor, open *Package Manager*. Click on *Add package from git URL*.
-
-Paste the following URL:
+In Unity Editor, open *Package Manager*. Click on *Add package from git URL* and paste the following URL:
 
       [https://github.com/jorgejgnz/HPTK.git](https://github.com/jorgejgnz/HPTK.git).
 
