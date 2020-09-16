@@ -12,8 +12,8 @@ Click on *Add* and Unity will download the UPM package. This package has no depe
 Download [Oculus Integration 20.0](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) from Asset Store or the [Oculus Archive](https://developer.oculus.com/downloads/package/unity-integration/) and import it.
 - Drag and drop the Oculus folder into Assets folder.
 
-      This will clone the master branch of HPTK. This repository does not contain submodules.
       Oculus Integration is a dependency for the InputDataProvider OVRSkeletonTracker, which reads hand data from OVRHand and OVRSkeleton components.
+      OVRSkeletonTracker is not included in the HPTK package.
 
 ## 3. Build Settings (Oculus Quest)
 - Switch platfrom to *Android*.
