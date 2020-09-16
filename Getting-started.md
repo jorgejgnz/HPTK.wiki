@@ -3,6 +3,7 @@
 ## 1. Obtain HPTK
 
 In Unity Editor, open *Package Manager*. Click on *Add package from git URL*.
+
 Paste the following URL: [https://github.com/jorgejgnz/HPTK.git](https://github.com/jorgejgnz/HPTK.git). Click on *Add*.
 
 ## 2. Import Oculus Integration
