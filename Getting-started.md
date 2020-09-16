@@ -4,7 +4,11 @@
 
 In Unity Editor, open *Package Manager*. Click on *Add package from git URL*.
 
-Paste the following URL: [https://github.com/jorgejgnz/HPTK.git](https://github.com/jorgejgnz/HPTK.git). Click on *Add*.
+Paste the following URL:
+
+      [https://github.com/jorgejgnz/HPTK.git](https://github.com/jorgejgnz/HPTK.git).
+
+Click on *Add*.
 
 ## 2. Import Oculus Integration
 Download [Oculus Integration 20.0](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) from Asset Store or the [Oculus Archive](https://developer.oculus.com/downloads/package/unity-integration/) and import it.
