@@ -16,7 +16,9 @@ Download [Oculus Integration 20.0](https://assetstore.unity.com/packages/tools/i
 
 ## 3. Build Settings (Oculus Quest)
 - Switch platfrom to *Android*.
-- Set *Texture compression* to *ASTC*. This may take a while, you can take a break 😊
+- Set *Texture compression* to *ASTC*.
+
+This may take a while, you can take a break 😊
 
 <a href="https://www.buymeacoffee.com/jorgejgnz" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
 
