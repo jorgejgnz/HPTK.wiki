@@ -50,11 +50,17 @@ Player/Other:
 - Disable components *OVRSkeletonRender, OVRMesh, OVRMeshRenderer & SkinnedMeshRenderer* for every *OVRHandPrefab*.
 
 ## 6. Setup HPTK specific components
-- Add *SpAvatar+Dummy* prefab to the Scene (move them so SpAvatar is close to *OVRCameraRig*).
-- Set *Hand Data* and *Bone Data* fields for every *OVRSkeletonTracker* component in the Scene.
+- Add *SpAvatar+Dummy* prefab to the Scene (make sure that SpAvatar is close to *OVRCameraRig*).
 - Add *HPTKCore* prefab to the Scene. Drag & drop *CenterEyeAnchor* (child of *OVRCameraRig*) into *TrackedCamera* field in *CoreModel* component (*HPTKCore*).
 
-## 7. HPTK Configuration Assets
+## 7. Setup Oculus specific HPTK components
+- Download [OVRSkeletonTracker.cs](https://github.com/jorgejgnz/HPTK-Sample/blob/master/Assets/HPTK-Sample/Scripts/Input/OVRSkeletonTracker.cs). Store it in *Assets/(YourCustomFolder)/Scripts/Input/*.
+- Add 2 empty gameobjects as children of *SpAvatar>InputDataProviders* in the scene. Rename them to *OVRSkeletonTracker.L* and *OVRSkeletonTracker.R*.
+- Add a OVRSkeletonTracker component to each of them.
+- Set *Hand Data* and *Bone Data* fields for each *OVRSkeletonTracker* component with their corresponding *OVRHandPrefabs*.
+- Set *OVRSkeletonTracker.x* to *SpAvatar>Modules>x>Input>InputModel* (InputModel component).
+
+## 8. HPTK Configuration Assets
 HPTK includes different configuration assets which default values have already been fine-tuned for a generic purpose. If you need more sensible gesture detection or different hand physics configurations, you can modify the following configuration assets:
 - CoreConfiguration.
 - HandPhysicsConfiguration.
@@ -62,6 +68,6 @@ HPTK includes different configuration assets which default values have already b
       You can create new configuration assets by doing right-click on the Project window in the Unity Editor. Then go to Create/HPTK/*.
       To use these assets, drag & drop them in any CoreModel or HandPhysicsModel component.
 
-## 8. Community and support
+## 9. Community and support
 If you'd like to discuss your issues or ideas to improve this project, please join the following Discord server: [VRdevs&testers](https://discord.gg/7kRYjX7).
 There is a public channel called #hptk.
