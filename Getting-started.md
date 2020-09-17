@@ -16,7 +16,7 @@ Download [Oculus Integration 20.0](https://assetstore.unity.com/packages/tools/i
 
 ## 3. Build Settings (Oculus Quest)
 - Switch platfrom to *Android*.
-- Set *Texture compression* to *ASTC*.
+- Set *Texture compression* to *ASTC*. <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="jorgejgnz" data-color="#FF5F5F" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000" data-font-color="#fff" data-coffee-color="#fd0" ></script>
   
 ## 4. Project Settings (!)
 HPTK relies on nVidia PhysX and Unity's built-in Configurable Joints to simulate hand physics. HPTK has been tested under the following recommended settings:
