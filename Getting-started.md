@@ -50,7 +50,7 @@ Player/Other:
 - Disable components *OVRSkeletonRender, OVRMesh, OVRMeshRenderer & SkinnedMeshRenderer* for every *OVRHandPrefab*.
 
 ## 6. Setup HPTK specific components
-- Add *SpAvatar+Dummy* prefab to the Scene (make sure that SpAvatar is close to *OVRCameraRig*).
+- Add *SpAvatar+Dummy* prefab to the Scene (make sure that *SpAvatar* is close to *OVRCameraRig*).
 - Add *HPTKCore* prefab to the Scene. Drag & drop *CenterEyeAnchor* (child of *OVRCameraRig*) into *TrackedCamera* field in *CoreModel* component (*HPTKCore*).
 
 ## 7. Setup Oculus specific HPTK components
