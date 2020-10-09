@@ -26,8 +26,8 @@ This may take a while, you can take a break 😊
 HPTK relies on nVidia PhysX and Unity's built-in Configurable Joints to simulate hand physics. HPTK has been tested under the following recommended settings:
 
 Physics:
-- Default Solver Iterations: 20.
-- Default Solver Velocity Iterations: 15.
+- Default Solver Iterations: 100.
+- Default Solver Velocity Iterations: 50.
 - Friction Type: *Two Directional Friction Type*.
 - Solver Type: *Temporal Gauss Seidel*.
 - Default values for other variables.
