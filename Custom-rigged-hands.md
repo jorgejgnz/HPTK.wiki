@@ -1,6 +1,6 @@
 # How to set up custom rigged hands
 
-HPTK supports other rigged hands appart from the included ones (from Oculus Package). However, custom rigged hand models have to fulfill some requirements in order to be compatible with HPTK and its modules.
+HPTK supports other rigged hands apart from the included ones (from Oculus Package). However, custom rigged hand models have to fulfill some requirements in order to be compatible with HPTK and its modules.
 
 ## Requirements
  - Increasing local rotation on Z axis means rotating towards the palm of the hand for every bone of both hands.
@@ -32,8 +32,8 @@ Simplified hand armature
 </table>
 
 ## Recommendations for hand tracking
-If Input module will be used and its InputDataProvider will get hand data from hand tracking, the following points are highly recommendable:
- - Use an offset for wrists positions. If InputModel's InputDataProvider is getting data from hand tracking, real wrist might not match model's wrist and this can break self-perception and, therefore, breaking inmersion.
+If Input module will be used and its InputDataProvider will get hand data from hand tracking, the following points are highly recomendable:
+ - Use an offset for wrists positions. If InputModel's InputDataProvider is getting data from hand tracking, real wrist might not match model's wrist and this can break self-perception and, therefore, breaking immersion.
  - Scale hands to match the size of your users's hands.
 
 ## Armature
@@ -65,7 +65,9 @@ Armature hierarchy (without offset)
 
 ## Automatic Hand Setup
 
-- **Finger radius:** Radius of the capsule colliders that will be generated for each bone. These colliders can be edited after generation if fine tunning is necessary.
+HPTK package contains a script to set up all needed from a basic hand armature. This script will create different hand representations with their points, triggers, colliders, ConfigurableJoints, rays and data models (ProxyHandModel, HandModels, FingerModels and BoneModels). This script is a Unity component that you can attach anywhere in the scene. Following points describe some of its parameters:
+
+- **Finger radius:** Radius of the capsule colliders that will be generated for each bone. These colliders can be edited after generation if fine tuning is necessary.
 - **Index and Thumb root bones:** First transforms of thumb and index fingers. They are required to be children of wrist (or wrist offset if it's used).
 - **ProxyHandModule:** HPTK module prefab that will be instantiated in the generated hand. Included in HPTK package.
 - **Default palm mesh:** If there is no specific mesh for palms available, using a Cylinder primitive is highly recommended.
@@ -89,6 +91,6 @@ If rotating bone axis to match the expected rotation results in undesired mesh d
 - If armature doesn't contain bones for finger tips, enable _Armature / Add leaf bones_ in FBX export settings (Blender).
 
 Once imported in Unity, hand sub-armature has to follow these requirements before being parsed by _Automatic Hand Setup_ component:
-1. Aforementioned hierachy is also present for hand armature (sub-armature of the full-body armature).
+1. Aforementioned hierarchy is also present for hand armature (sub-armature of the full-body armature).
 1. Axis rotations for wrist and bones meet requirements mentioned in previous sections.
 1. Finger tips are present and not redundant. They are positioned properly. 
