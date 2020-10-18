@@ -72,7 +72,7 @@ Set **Project Settings** according to [Getting started](https://github.com/jorge
 1. Find its first **MeshRenderer** component. 
 1. Add a **MeshCollider** under that MeshRenderer. Set **Convex** to *true*.
 1. Set the layer of the **Object** to *Default* or *UI*.
-1. Set the layer of the object that has the MeshCollider attached, to *HPTK*.
+1. Set the layer of the **object with the MeshCollider attached**, to *HPTK*.
 1. Add a new empty object inside the Object called **[Modules]**.
 1. Add **InteractableModule** prefab as child of *[Modules]* object. Set  InteractableModule > InteractableModel **.rigidbodyRef**.
 1. Add an **InteractableRef** component to the Object. Set its reference to the Handler of its Interactable module (*InteractableModule > InteractableController*).
