@@ -1,4 +1,4 @@
-# Integration with MRTK (Oculus Quest)
+# Integrating MRTK (Oculus Quest)
 
 ## 1. Obtain MRTK
 
