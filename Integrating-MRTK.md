@@ -45,17 +45,21 @@ Set **Project Settings** according to [Getting started](https://github.com/jorge
 
 - Wait For: *3 seconds*
 
+**InputDataProviders**
 - Find OVR Hands ForIdps: *true*
 - Ovr Skeleton Tracker L: *OVRSkeletonTracker.L*
 - Ovr Skeleton Tracker R: *OVRSkeletonTracker.R*
 
+**Default SMR**
 - Disable Default SMR: *any*
 - Apply Mat To Default SMR: *true*
 - Mat To Apply: *Invisible material*
 
+**Parent**
 - Tracking Space Is Parent: *true*
 - Root HPTK: *HPTK root object*
 
+**Layer**
 - Apply Layer Under Root: *true*
 - Layer To Apply: *HPTK*
 
