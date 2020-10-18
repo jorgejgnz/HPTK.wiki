@@ -45,29 +45,25 @@ Set **Project Settings** according to [Getting started](https://github.com/jorge
 
 - Wait For: *3 seconds*
 
-InputDataProviders:
 - Find OVR Hands ForIdps: *true*
 - Ovr Skeleton Tracker L: *OVRSkeletonTracker.L*
 - Ovr Skeleton Tracker R: *OVRSkeletonTracker.R*
 
-Default SMR:
 - Disable Default SMR: *any*
 - Apply Mat To Default SMR: *true*
 - Mat To Apply: *Invisible material*
 
-Parent:
 - Tracking Space Is Parent: *true*
 - Root HPTK: *HPTK root object*
 
-Layer:
 - Apply Layer Under Root: *true*
 - Layer To Apply: *HPTK*
 
 ## 7. Configure MRTK pointer's layer mask
 
-1. Find the MixedRealityComponent in your Scene.
-1. Go to Input > Pointers > Pointer Settings.
-1. For each layer mask in the *Pointing Raycast Layer Masks* array, make sure that HPTK layer is disabled. 
+1. Find the **MixedRealityToolkit** component in your Scene.
+1. Go to **Input > Pointers > Pointer Settings**.
+1. For each layer mask in the *Pointing Raycast Layer Masks* array, make sure that **HPTK layer is disabled**. 
 
 ## 8. Add a grabbable object
 
