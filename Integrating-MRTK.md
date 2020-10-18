@@ -60,11 +60,11 @@ Layer:
 - Apply Layer Under Root: *true*
 - Layer To Apply: *HPTK*
 
-## 7. Configure Layer collision matrix
+## 7. Configure layer collision matrix
 
 (Under construction)
 
-## 8. Configure MRTK Pointer's layer mask
+## 8. Configure MRTK pointer's layer mask
 
 (Under construction)
 
