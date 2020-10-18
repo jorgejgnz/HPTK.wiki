@@ -16,7 +16,7 @@ In Unity Editor, open *Package Manager*. Click on *Add package from git URL* and
 
 Click on *Add* and Unity will download the UPM package. This package has no dependencies.
 
-## 3. Obtain required extra scripts
+## 3. Obtain required extra scripts (Oculus Quest)
 
 **InputDataProviders** are required to translate raw hand data into something understandable by the HPTK Input module. The InputDataProvider that adds support to Quest hand tracking can downloaded here: [OVRSkeletonTracker.cs](https://github.com/jorgejgnz/HPTK-Sample/blob/master/Assets/HPTK-Sample/Scripts/Input/OVRSkeletonTracker.cs)
 
