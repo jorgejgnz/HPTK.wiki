@@ -28,9 +28,12 @@ HPTK requires a certain configuration to get realistic hand physics.
 
 Set **Project Settings** according to [Getting started](https://github.com/jorgejgnz/HPTK/wiki/Getting-started) guide.
 
+**Configure layer collision matrix:**
+1. Create a new layer called *HPTK*.
+1. Make *HPTK* layer to ignore *Default* and *UI* layers.
+
 ## 5. Scene setup
 
-1. Create a new Layer called *HPTK*.
 1. Create a new empty object called *HPTK*. We will refer to it as the **HPTK root object**.
 1. Drag & drop **SpAvatar** prefab into this new HPTK root object.
 1. Change materials in SpAvatar to support **Standard render pipeline** (required by shaders included in MRTK).
@@ -60,14 +63,20 @@ Layer:
 - Apply Layer Under Root: *true*
 - Layer To Apply: *HPTK*
 
-## 7. Configure layer collision matrix
+## 7. Configure MRTK pointer's layer mask
 
-(Under construction)
+1. Find the MixedRealityComponent in your Scene.
+1. Go to Input > Pointers > Pointer Settings.
+1. For each layer mask in the *Pointing Raycast Layer Masks* array, make sure that HPTK layer is disabled. 
 
-## 8. Configure MRTK pointer's layer mask
+## 8. Add a grabbable object
 
-(Under construction)
-
-## 9. Add a grabbable object
-
-(Under construction)
+1. Drag & drop *MRTK/Examples/StandardAssets/Prefabs/Cheese* in your Scene. From now on, the **Object**.
+1. Remove its **NearInteractionGrabbable** component (optional).
+1. Find its first **MeshRenderer** component. 
+1. Add a **MeshCollider** under that MeshRenderer. Set **Convex** to *true*.
+1. Set the layer of the **Object** to *Default* or *UI*.
+1. Set the layer of the object that has the MeshCollider attached, to *HPTK*.
+1. Add a new empty object inside the Object called **[Modules]**.
+1. Add **InteractableModule** prefab as child of *[Modules]* object. Set  InteractableModule > InteractableModel **.rigidbodyRef**.
+1. Add an **InteractableRef** component to the Object. Set its reference to the Handler of its Interactable module (*InteractableModule > InteractableController*).
