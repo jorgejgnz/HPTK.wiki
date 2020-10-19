@@ -40,6 +40,7 @@ Set **Project Settings** according to [Getting started](https://github.com/jorge
 1. Drag & drop **HPTKCore** prefab into the HPTK root object.
 1. Add **OVRFinder** component to the HPTK root object. We will set its values later.
 1. Create two new empty objects under the HPTK root object. Attach **OVRSkeletonTracker** component to each of them. **Rename** these new objects to *OVRSkeletonTracker.L* and *OVRSkeletonTracker.R*.
+1. Remove **Ray objects** from every hand representation in SpAvatar. MRTK has its own implementation for rays.
 
 ## 6. Configure OVRFinder
 
