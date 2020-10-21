@@ -85,7 +85,7 @@ If rotating bone axis to match the expected rotation results in undesired mesh d
 - **Bone rotations match expected rotation but not wrist:** Rotate incorrect bones from _Edit mode_ in Blender and re-export the model.
 - **Wrist and bone rotations are exported with a rotation offset:** On FBX export settings in Blender, change _Primary Bone Axis_ and _Secondary Bone Axis_ until bone axis in Unity match aforementioned requirements.
 
-## How to fix full-body avatars
+## How to fix full-body avatars (Blebder)
 - Most full-body avatars are rigged from a T-Pose so one of the hand sub-armatures (its bones including its wrist) will have to be rotated 180º in _Edit mode_ (Blender) and re-exported.
 - _Primary Bone Axis_ as Y axis and _Secondary Bone Axis_ as -X axis is usually valid for Mixamo models.
 - If armature doesn't contain bones for finger tips, enable _Armature / Add leaf bones_ in FBX export settings (Blender).
