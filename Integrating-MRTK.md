@@ -51,6 +51,9 @@ Set **Project Settings** according to [Getting started](https://github.com/jorge
 - Ovr Skeleton Tracker L: *OVRSkeletonTracker.L*
 - Ovr Skeleton Tracker R: *OVRSkeletonTracker.R*
 
+**HPTK Slave SMR**
+- Copy Default SMR Material: *any*
+
 **Default SMR**
 - Disable Default SMR: *any*
 - Apply Mat To Default SMR: *true*
