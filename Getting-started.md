@@ -35,7 +35,7 @@ Physics:
 Time:
 - Fixed Timestep: 0.01.
 
-Player/Other:
+Player/Other (Oculus Quest):
 - Scripting backend: *ILCPP*.
 - Target architecture: *ARM64*.
 - Graphic APIs: Remove *Vulkan* (only *OpenGLES3*).
