@@ -40,6 +40,27 @@ Player/Other (Oculus Quest):
 - Target architecture: *ARM64*.
 - Graphic APIs: Remove *Vulkan* (only *OpenGLES3*).
 
+The following table shows a comparison of how this configuration affects the realism of the simulation:
+
+<table>
+<tr>
+<td>
+<img src="https://i.imgur.com/S81Okwu.gif" height="300"/>
+</td>
+<td>
+<img src="https://i.imgur.com/VtsO3BM.gif" height="300"/>
+</td>
+</tr>
+<tr>
+<td align="center">
+Unconfigured
+</td>
+<td align="center">
+Configured
+</td>
+</tr>
+</table>
+
 ## 5. Setup a scene with hand tracking support (Oculus Quest)
 - Install XR Plugin Management. Add *Oculus* in *Plug-in Providers*.
 - Set *Stereo Rendering Mode Desktop* to *Single Pass Instanced*. Set *Stereo Rendering Mode Android* to *Multiview*.
