@@ -53,7 +53,7 @@ The following table shows a comparison of how this configuration affects the rea
 </tr>
 <tr>
 <td align="center">
-Unconfigured
+Default
 </td>
 <td align="center">
 Configured
