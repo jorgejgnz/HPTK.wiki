@@ -28,6 +28,7 @@ HPTK relies on nVidia PhysX and Unity's built-in Configurable Joints to simulate
 Physics:
 - Default Solver Iterations: 50.
 - Default Solver Velocity Iterations: 25.
+- Enable Adaptative Force: *enabled*
 - Friction Type: *Two Directional Friction Type*.
 - Solver Type: *Temporal Gauss Seidel*.
 - Default values for other variables.
@@ -63,7 +64,10 @@ Configured
 
 ## 5. Setup a scene with hand tracking support (Oculus Quest)
 - Install XR Plugin Management. Add *Oculus* in *Plug-in Providers*.
-- Set *Stereo Rendering Mode Desktop* to *Single Pass Instanced*. Set *Stereo Rendering Mode Android* to *Multiview*.
+- Set *Stereo Rendering Mode (Android)* to *Multiview*.
+
+> The built-in URP shader will not work in the default Oculus stereo rendering mode (PC): _Single Pass Instanced_. If you want to use this shader and you're experiencing **rendering issues**, please check that you are targeting to Android platform and that you are using _Multiview_ as Oculus stereo rendering mode (Android).
+
 - Delete any *MainCamera* in scene. Add *OVRCameraRig* prefab.
 - Add *OVRHandPrefabs* for each hand as **children** of *LeftHandAnchor* and *RightHandAnchor* (children of *OVRCameraRig* object).
 - Set *Hand Tracking Support* (*OVRManager* component in *OVRCameraRig* object) to *Controllers And Hands*.
