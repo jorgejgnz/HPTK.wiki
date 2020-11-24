@@ -9,7 +9,7 @@ In Unity Editor, open *Package Manager*. Click on *Add package from git URL* and
 Click on *Add* and Unity will download the UPM package. This package has no dependencies.
 
 ## 2. Import Oculus Integration
-Download [Oculus Integration 20.0](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) from Asset Store or the [Oculus Archive](https://developer.oculus.com/downloads/package/unity-integration/) and import it.
+Download [Oculus Integration 20.1](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022) from Asset Store or the [Oculus Archive](https://developer.oculus.com/downloads/package/unity-integration/) and import it.
 
       Oculus Integration is a dependency for the InputDataProvider OVRSkeletonTracker, which reads hand data from OVRHand and OVRSkeleton components.
       OVRSkeletonTracker is not included in the HPTK package. We will download it in following steps.
