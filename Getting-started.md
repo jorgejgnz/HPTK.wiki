@@ -83,7 +83,7 @@ Configured
 - Add 2 empty gameobjects as children of *SpAvatar>InputDataProviders* in the scene. Rename them to *OVRSkeletonTracker.L* and *OVRSkeletonTracker.R*.
 - Add a OVRSkeletonTracker component to each of them.
 - Set *Hand Data* and *Bone Data* fields for each *OVRSkeletonTracker* component with their corresponding *OVRHandPrefabs*.
-- Set *OVRSkeletonTracker.x* to *SpAvatar>Modules>x>Input>InputModel* (InputModel component).
+- Set *OVRSkeletonTracker.x* as Input Data Provider in *SpAvatar>ProxyHand.X>[Modules]>Input.X>InputModel.X* (InputModel component).
 
 ## 8. HPTK Configuration Assets
 HPTK includes different configuration assets which default values have already been fine-tuned for a generic purpose. If you need more sensible gesture detection or different hand physics configurations, you can modify the following configuration assets:
