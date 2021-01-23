@@ -65,11 +65,11 @@ HPTK package contains a script to set up all needed from a basic hand armature. 
 
 - **Finger radius:** Radius of the capsule colliders that will be generated for each bone. These colliders can be edited after generation if fine tuning is necessary.
 - **Index and Thumb root bones:** First transforms of thumb and index fingers. They are required to be children of wrist (or wrist offset if it's used).
-- **ProxyHandModule:** HPTK module prefab that will be instantiated in the generated hand. Included in HPTK package.
+- **ProxyHandModule:** HPTK module prefab that will be instantiated in the generated hand. Included in the HPTK package.
 - **Default palm mesh:** If there is no specific mesh for palms available, using a Cylinder primitive is highly recommended.
 - **Skin physic material:** Physical material that will be applied to generated colliders.
-- **Generate Armature Anchors:** Original armature will be modified to include anchors which are empty gameobjects placed on each armature bone but preserving valid home rotations (world axis). These anchors can be set only as children of pre-existing bones or as parent. This operation will throw exceptions if applied on armature prefabs. In that case, unpack prefab first.
-- **Clone Master Hand:** Use original armature bones as master bones. Recommended if you don't expect to use hand physics.
+- **Generate armature anchors:** Original armature will be modified to include anchors which are empty gameobjects placed on each armature bone but preserving valid home rotations (world axis). These anchors can be set only as children of pre-existing bones or as parent. This operation will throw exceptions if applied on armature prefabs. In that case, unpack prefab first.
+- **Use original armature as:** Use original armature bones as master or slave bones. If don't expect to use hand physics, use them as master. If you expect to use hand physics, use them as slave. If you don't want to modify the original armature, set this option to None.
 - Children of wrist (or wrist offset if it's used) with child count >0 will be considered as fingers and the children of these fingers can only have one single child recursively (clean branch).
 - Generated HandModels will only contain references to FingerModels for Index and Thumb. Other detected fingers will have their generated FingerModels but the references to these FingerModels have to be added in each HandModel manually.
 - Master, slave and ghost hands will be generated. If slave or ghost hand representations are not needed, they can be deleted.
