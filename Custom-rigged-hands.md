@@ -4,9 +4,7 @@ HPTK supports other rigged hands apart from the included ones (from Oculus Packa
 
 The following video shows how to setup HPTK hands (including HandPhysics module) from an arbitrary armature:
 
-▶️ [HPTK - From custom hand armature to hand physics (Oculus Quest)](https://www.youtube.com/watch?v=EGgNOASvbwk)
-
-> The project used in this video was previously configured according to [HPTK Getting-Started Guide](https://github.com/jorgejgnz/HPTK/wiki/Getting-started)
+▶️ [Setting up hand physics for full-body avatars (Mixamo, Oculus Quest)](https://www.youtube.com/watch?v=yDlPz0PdMQY)
 
 ## Requirements
  - Wrist and bone local rotations match world axis when these local rotations are set to 0 (Quaternion.identity).
